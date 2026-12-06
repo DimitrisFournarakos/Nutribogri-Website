@@ -10,6 +10,9 @@ The [nutribogri.gr](https://nutribogri.gr) website introduces Maria Bogri, a Cli
 - Body composition analysis
 - Online nutritional support through E-DIET
 
+## Contact Form
+The website includes a contact form that allows visitors to get in touch with the dietitian directly. Visitors can use it to ask questions about the services or request an appointment.
+
 ## Technologies
 
 - React
