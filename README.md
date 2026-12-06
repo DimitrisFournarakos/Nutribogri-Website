@@ -1,8 +1,6 @@
 # Nutribogri-Website
 The [nutribogri.gr](https://nutribogri.gr) website introduces the practice of Maria Bogri, Clinical Dietitian-Nutritionist, and the nutritional support services she offers.
 
-This repository does not contain the website’s source code. The source code is maintained in a separate private repository to protect the dietitian’s personal data and private website assets.
-
 ## Services
 
 - Personalized weight management
