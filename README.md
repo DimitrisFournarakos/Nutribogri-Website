@@ -16,6 +16,15 @@ The website includes information about Maria Bogri’s biography and professiona
 ## Contact Form
 The website includes a contact form that allows visitors to get in touch with the dietitian directly. Visitors can use it to ask questions about the services or request an appointment.
 
+## Search Engine Optimazation (SEO)
+
+The website includes several basic SEO features to help search engines understand and discover its pages:
+
+- **Page-specific metadata:** Each page has its own title and meta description, featuring relevant content and search terms, including dietitian services in Aegina.
+- **Indexing directives:** A `robots` meta tag instructs search engines to index pages and follow their links.
+- **Social sharing metadata:** Open Graph and Twitter Card tags provide page titles, descriptions, and an image for link previews on social platforms.
+- **XML sitemap:** An XML sitemap is generated during the Vite build for the configured website domain and main routes, helping search engines discover the site’s pages.
+
 ## Technologies
 
 - React
