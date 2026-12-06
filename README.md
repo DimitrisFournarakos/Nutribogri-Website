@@ -1,5 +1,5 @@
 # Nutribogri-Website
-The [nutribogri.gr](https://nutribogri.gr) website introduces the practice of Maria Bogri, Clinical Dietitian-Nutritionist, and the nutritional support services she offers.
+The [nutribogri.gr](https://nutribogri.gr) website introduces Maria Bogri, a Clinical Dietitian-Nutritionist, and the nutritional support services she offers. It provides information about weight management, clinical and sports nutrition, nutrition at different stages of life, body composition analysis, and online E-DIET services. Visitors can also learn about her professional background, read client reviews, and find contact details to book an appointment.
 
 ## Services
 
