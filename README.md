@@ -1,7 +1,7 @@
 # Nutribogri-Website
-The nutribogri.gr website introduces the practice of Maria Bogri, Clinical Dietitian-Nutritionist, and the nutritional support services she offers.
+The [nutribogri.gr](https://nutribogri.gr) website introduces the practice of Maria Bogri, Clinical Dietitian-Nutritionist, and the nutritional support services she offers.
 
-This repository contains the source code and website assets for [nutribogri.gr](https://nutribogri.gr), the website of Maria Bogri, Clinical Dietitian-Nutritionist.
+This repository does not contain the website’s source code. The source code is maintained in a separate private repository to protect the dietitian’s personal data and private website assets.
 
 ## Services
 
