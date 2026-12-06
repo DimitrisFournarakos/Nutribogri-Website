@@ -21,4 +21,4 @@ The [nutribogri.gr](https://nutribogri.gr) website introduces Maria Bogri, a Cli
 
 ## Privacy and repository access
 
-This README is public in order to introduce the nutribogri.gr website. However, the website’s source code and related assets are maintained in a separate private repository because they may contain personal data, including professional profile information, images, and contact details. Access to that repository is limited to authorized users, and its contents are not intended for public distribution, unauthorized copying, or local execution.
+This README is public in order to introduce the website. However, the website’s source code and related assets are maintained in a separate private repository because they may contain personal data, including professional profile information, images, and contact details. Access to that repository is limited to authorized users, and its contents are not intended for public distribution, unauthorized copying, or local execution.
